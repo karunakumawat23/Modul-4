@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Example</title>
+</head>
+<body>
+    <h1 id="title">technology</h1>
+<button id="btn">Click Me</button>
+ <script>
+        var a = document.getElementById("title");
+           var button = document.getElementById("btn");
+
+        button.addEventListener("click", function() {
+            var a = document.getElementById("title");
+            a.innerHTML = "name";              
+            a.style.background = "black";      
+            a.style.color = "white";  
+            a.style.textAlign = "center"; 
+        });      
+    </script>
+</body>
+</html>
